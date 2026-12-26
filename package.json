@@ -10,6 +10,6 @@
     "tegami": "node scripts/tegami.mts"
   },
   "devDependencies": {
-    "tegami": "1.5.0"
+    "tegami": "1.6.0"
   }
 }
