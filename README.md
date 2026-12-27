@@ -81,10 +81,11 @@ Releases are published as follows:
 - **Native executable** (`licensor` / `licensor.exe`) for fast cold start
 - No Java runtime is required to use the native archives
 
-Supported native targets: 
+Supported native targets:
 - Linux (x64, arm64)
-- macOS (Intel, Apple Silicon)
 - Windows x64
+
+macOS binaries (Intel, Apple Silicon) are published with releases but are not covered by CI tests, as macOS runners are scarce and most runs fail after hanging. Expect these builds to be less stable.
 
 ```bash
 sbt nativeImage
