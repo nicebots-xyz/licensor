@@ -1,9 +1,9 @@
 core:changelogs:
-  - content: "---\npackages:\n  licensor:\n    type: patch\n---\n\n### Release binaries are attached again\n\nReleases are created as drafts, get their binaries, then are published, as immutable releases require. v0.2.0 has no binaries: use v0.2.1 or later.\n"
-    filename: 2026-11-17-immutable-releases.md
+  - content: "---\npackages:\n  licensor:\n    type: patch\n---\n\n### macOS support caveat\n\nRemoved macOS from the listed supported native targets in the README. macOS binaries are still published with releases, but they are not covered by CI tests because macOS runners are scarce and most runs fail after hanging, so these builds should be considered less stable. The test matrix no longer includes macOS.\n"
+    filename: 2026-12-27-remove-macos-support-mentions.md
     v: 0.0.0
 core:packages:
   - changelogIds:
-      - 2026-11-17-immutable-releases.md
+      - 2026-12-27-remove-macos-support-mentions.md
     id: release:licensor
     updated: true
