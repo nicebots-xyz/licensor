@@ -85,7 +85,7 @@ Supported native targets:
 - Linux (x64, arm64)
 - Windows x64
 
-macOS binaries (Intel, Apple Silicon) are published with releases but are not covered by CI tests, as GitHub does not provide macOS runners for open-source projects. Expect these builds to be less stable.
+macOS binaries (Intel, Apple Silicon) are published with releases but are not covered by CI tests, as macOS runners are scarce and most runs fail after hanging. Expect these builds to be less stable.
 
 ```bash
 sbt nativeImage
